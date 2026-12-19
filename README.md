@@ -63,7 +63,7 @@ Se você testou o jogo (no **PC** ou no **celular**), qualquer comentário ajuda
 - O ritmo das ondas, a curva dos *tiers* e a dificuldade dos *Bosses* estão equilibrados?
 - A colisão das granadas e o posicionamento dos muros na Arena Tática fazem sentido?
 
-### 📱 Celular
+### Celular
 - O tamanho e a posição do **joystick virtual** e dos botões atrapalham a visão ou a área de jogo?
 - O **`AIM LOCK`** ajuda ou briga com o movimento (principalmente usando o *dash* do Smoker)?
 - A leitura do HUD (vida, stamina, munição e botões de arma) fica confortável na sua tela?
