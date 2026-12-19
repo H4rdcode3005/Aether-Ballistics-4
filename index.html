@@ -3252,8 +3252,8 @@
 
       // Modos de jogo
       ui.menuModeSelect.innerHTML = '';
-      Object.values(GAME_MODES).forEach(md => {
-        const selected = state.mode === md.id;
+      Object.entries(GAME_MODES).forEach(([modeKey, md]) => {
+        const selected = state.mode === modeKey;
         const btn = document.createElement('button');
         btn.className = `text-left p-3.5 rounded-2xl border transition cursor-pointer flex flex-col gap-1 ${
           selected
@@ -3266,7 +3266,7 @@
           <p class="text-[11px] text-slate-300 leading-snug">${md.desc}</p>
         `;
         btn.addEventListener('click', () => {
-          state.mode = md.id;
+          state.mode = modeKey;
           renderMenuSelections();
         });
         ui.menuModeSelect.appendChild(btn);
